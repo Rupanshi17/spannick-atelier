@@ -1,29 +1,413 @@
 import { createFileRoute } from "@tanstack/react-router";
+import heroPatriarch from "@/assets/hero-patriarch.jpg";
+import lapelStitch from "@/assets/lapel-stitch.jpg";
+import groomIvory from "@/assets/groom-ivory.jpg";
+import blackTie from "@/assets/black-tie.jpg";
+import cufflinks from "@/assets/cufflinks.jpg";
+import atelier from "@/assets/atelier.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Your App" },
-      { name: "description", content: "Replace this with a one-sentence description of your app." },
-      { property: "og:title", content: "Your App" },
-      { property: "og:description", content: "Replace this with a one-sentence description of your app." },
+      { title: "Spannick by Luthras — Bespoke Tailoring House, Jaipur" },
+      {
+        name: "description",
+        content:
+          "A century of bespoke tailoring from Jaipur, dressing India's most distinguished gentlemen. Private consultations by appointment.",
+      },
+      { property: "og:title", content: "Spannick by Luthras — Bespoke Tailoring House" },
+      {
+        property: "og:description",
+        content:
+          "A century of bespoke tailoring from Jaipur, dressing India's most distinguished gentlemen.",
+      },
+      { property: "og:type", content: "website" },
     ],
   }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
+    <div className="bg-paper text-charcoal font-sans">
+      {/* Texture atmosphere */}
+      <div className="fixed inset-0 texture-overlay z-50" />
+
+      {/* Navigation */}
+      <nav className="fixed top-0 w-full z-40 flex justify-between items-center px-8 py-6 mix-blend-difference text-paper">
+        <div className="text-[10px] kerning-loose font-medium uppercase">
+          Est. 1924 — Jaipur
+        </div>
+        <div className="absolute left-1/2 -translate-x-1/2">
+          <span className="font-serif text-2xl tracking-tight">SPANNICK</span>
+        </div>
+        <div className="flex gap-8 items-center">
+          <a href="#house" className="hidden md:inline text-[10px] kerning-loose uppercase">
+            The House
+          </a>
+          <a
+            href="#appointment"
+            className="px-5 py-2 border border-paper/25 text-[10px] kerning-loose uppercase backdrop-blur-md hover:bg-paper hover:text-midnight transition-colors duration-500"
+          >
+            Reserve Suite
+          </a>
+        </div>
+      </nav>
+
+      {/* Hero */}
+      <section className="relative h-screen flex flex-col justify-center items-center overflow-hidden bg-midnight">
+        <div className="absolute inset-0 opacity-60 animate-reveal-fade">
+          <img
+            src={heroPatriarch}
+            alt="A distinguished gentleman in a bespoke navy bandhgala in a Jaipur haveli"
+            width={1920}
+            height={1280}
+            className="w-full h-full object-cover animate-hero-zoom"
+          />
+        </div>
+
+        <div className="relative z-10 text-center px-4 animate-reveal-up">
+          <h2 className="text-gold text-[10px] kerning-loose uppercase mb-6">
+            The Tailor to the Republic
+          </h2>
+          <h1 className="font-serif text-5xl md:text-8xl text-paper leading-tight mb-8">
+            Spannick <span className="italic font-normal">by</span> Luthras
+          </h1>
+          <div className="flex justify-center">
+            <div className="w-px h-16 bg-gold/40" />
+          </div>
+        </div>
+
+        {/* Pattern marker */}
+        <div className="absolute bottom-12 left-12 border-l border-gold/40 pl-4 py-2 z-10">
+          <p className="text-[10px] text-gold/70 uppercase kerning-loose mb-1">Pattern No.</p>
+          <p className="text-paper/80 font-serif">JL-001 / MMXXIV</p>
+        </div>
+        <div className="absolute bottom-12 right-12 text-right z-10">
+          <p className="text-[10px] text-gold/70 uppercase kerning-loose mb-1">Chapter I</p>
+          <p className="text-paper/80 font-serif italic">The Arrival</p>
+        </div>
+      </section>
+
+      {/* The House — Editorial Composition */}
+      <section id="house" className="py-32 px-8 max-w-7xl mx-auto">
+        <div className="grid grid-cols-12 gap-8 items-end mb-32">
+          <div className="col-span-12 lg:col-span-5">
+            <h3 className="text-[10px] kerning-loose text-gold uppercase mb-8">
+              The Anatomy of Influence
+            </h3>
+            <p className="font-serif text-3xl md:text-5xl leading-tight mb-12 text-balance">
+              Where heritage meets{" "}
+              <span className="italic underline decoration-gold/40 underline-offset-8">
+                unrivalled authority
+              </span>
+              .
+            </p>
+            <p className="text-charcoal/70 leading-relaxed max-w-md mb-10 text-pretty">
+              Our Jaipur-rooted craftsmanship is not about the stitch alone. It is about the
+              presence required for the boardroom, the parliament, and the altar — earned, never
+              announced.
+            </p>
+            <a
+              href="#journey"
+              className="inline-block text-[10px] kerning-loose uppercase border-b border-gold pb-2 hover:text-gold transition-colors"
+            >
+              Discover the Bespoke Journey
+            </a>
+          </div>
+
+          <div className="col-span-12 lg:col-span-7 relative">
+            <div className="relative aspect-[4/5] w-full overflow-hidden">
+              <img
+                src={lapelStitch}
+                alt="Hand-pick-stitched lapel with antique gold pin"
+                loading="lazy"
+                width={1000}
+                height={1248}
+                className="w-full h-full object-cover"
+              />
+            </div>
+            <div className="absolute -bottom-8 -left-8 bg-midnight p-8 text-paper max-w-xs shadow-2xl">
+              <p className="text-[10px] kerning-loose text-gold uppercase mb-2">Signature</p>
+              <p className="font-serif text-lg leading-snug">
+                The 'Luthra' Hand-Roll Lapel
+              </p>
+            </div>
+          </div>
+        </div>
+
+        {/* Three pillars */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-16 py-24 border-t border-stone-line">
+          {[
+            {
+              num: "01. Private Suite",
+              title: "In-Residence Consultation",
+              body:
+                "Our Master Cutter travels globally to your residence, office, or chosen hotel suite for fitting and cloth selection.",
+            },
+            {
+              num: "02. Heritage Cloth",
+              title: "The Exclusive Archive",
+              body:
+                "Access a private library of Vicuña, Holland & Sherry super 180s, rare silks, and hand-loomed textiles curated over decades.",
+            },
+            {
+              num: "03. Distinction",
+              title: "The Gentry Portfolio",
+              body:
+                "Three generations of industrial families, statesmen, and royal households have entrusted us with their wardrobe.",
+            },
+          ].map((p) => (
+            <div key={p.num} className="space-y-4">
+              <p className="text-[10px] kerning-loose text-gold uppercase">{p.num}</p>
+              <h4 className="font-serif text-2xl">{p.title}</h4>
+              <p className="text-sm text-charcoal/65 leading-relaxed">{p.body}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* The Bespoke Journey */}
+      <section id="journey" className="bg-paper py-32 px-8 border-t border-stone-line">
+        <div className="max-w-7xl mx-auto">
+          <div className="flex flex-col md:flex-row md:items-end justify-between mb-20 gap-6">
+            <h2 className="font-serif text-4xl md:text-6xl">
+              The <span className="italic">Bespoke</span> Journey
+            </h2>
+            <p className="text-[10px] kerning-loose text-gold uppercase max-w-xs">
+              Five chapters, refined across a century.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-5 border-t border-stone-line">
+            {[
+              ["01", "Dialogue", "An unhurried conversation on lifestyle, posture, and intent."],
+              ["02", "Cloth", "Selection from our private archive of the world's finest mills."],
+              ["03", "The Cut", "Your pattern, hand-drawn on paper, exclusive to you alone."],
+              ["04", "Fitting", "Adjusted to the millimetre across two private appointments."],
+              ["05", "Delivery", "Hand-finished, pressed, registered in the house archive."],
+            ].map(([n, t, b]) => (
+              <div
+                key={n}
+                className="p-10 border-b md:border-b-0 md:border-r border-stone-line last:border-r-0 hover:bg-stone-line/30 transition-colors duration-500"
+              >
+                <div className="text-[10px] kerning-loose mb-12 text-gold">{n}</div>
+                <h3 className="font-serif text-2xl mb-4">{t}</h3>
+                <p className="text-sm text-charcoal/65 leading-relaxed">{b}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Clientele prestige strip */}
+      <section className="py-12 border-y border-stone-line bg-paper">
+        <div className="max-w-7xl mx-auto px-8 flex flex-wrap justify-center gap-x-12 gap-y-4">
+          {[
+            "Industrial Houses",
+            "State Dignitaries",
+            "Royal Households of Rajasthan",
+            "NRI Patrons",
+            "Counsel & Bench",
+          ].map((c) => (
+            <span
+              key={c}
+              className="text-[10px] kerning-loose uppercase text-charcoal/45 font-medium"
+            >
+              {c}
+            </span>
+          ))}
+        </div>
+      </section>
+
+      {/* Editorial Gallery: Groom's Registry */}
+      <section className="bg-midnight py-32 overflow-hidden">
+        <div className="px-8 mb-20 flex flex-col md:flex-row justify-between items-start md:items-end gap-6 max-w-7xl mx-auto">
+          <h2 className="font-serif text-4xl md:text-6xl text-paper">
+            The <span className="italic">Groom's</span> Registry
+          </h2>
+          <p className="text-[10px] kerning-loose text-gold uppercase max-w-xs md:text-right">
+            The standard for high-society weddings and royal galas.
+          </p>
+        </div>
+
+        <div className="flex gap-8 px-8 overflow-x-auto pb-12 snap-x scroll-px-8">
+          {[
+            { img: groomIvory, label: "Ivory Silk Sherwani", title: "The Raj Palace Wedding", offset: false },
+            { img: blackTie, label: "Black Tie Authority", title: "Evening of the Industrialists", offset: true },
+            { img: cufflinks, label: "Emerald & Antique Gold", title: "The Curator's Detail", offset: false },
+          ].map((g) => (
+            <figure
+              key={g.title}
+              className={`min-w-[340px] md:min-w-[420px] snap-center ${g.offset ? "md:translate-y-12" : ""}`}
+            >
+              <div className="w-full aspect-[2/3] overflow-hidden">
+                <img
+                  src={g.img}
+                  alt={g.title}
+                  loading="lazy"
+                  width={800}
+                  height={1200}
+                  className="w-full h-full object-cover transition-transform duration-[1200ms] hover:scale-105"
+                />
+              </div>
+              <figcaption className="mt-4">
+                <p className="text-[10px] kerning-loose text-gold uppercase mb-1">{g.label}</p>
+                <p className="font-serif text-paper text-lg">{g.title}</p>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
+
+      {/* Testimonial — editorial pull-quote */}
+      <section className="py-32 px-8 bg-paper">
+        <div className="max-w-4xl mx-auto text-center">
+          <p className="text-gold font-serif text-5xl leading-none mb-8">&ldquo;</p>
+          <blockquote className="font-serif italic text-2xl md:text-4xl leading-snug text-charcoal text-balance mb-12">
+            Three generations of my family have been dressed at Spannick. They do not sell suits.
+            They confer presence.
+          </blockquote>
+          <p className="text-[10px] kerning-loose text-charcoal/50 uppercase">
+            — A Patron, Industrial House of Mumbai
+          </p>
+        </div>
+      </section>
+
+      {/* Wedding & NRI dual panel */}
+      <section className="grid grid-cols-1 md:grid-cols-2 border-t border-stone-line">
+        <div className="relative flex flex-col justify-end p-12 min-h-[60vh] overflow-hidden">
+          <img
+            src={groomIvory}
+            alt=""
+            loading="lazy"
+            className="absolute inset-0 w-full h-full object-cover -z-10 opacity-90"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-midnight/80 via-midnight/30 to-transparent -z-10" />
+          <div className="bg-paper p-8 max-w-sm">
+            <p className="text-[10px] kerning-loose text-gold uppercase mb-3">For The Occasion</p>
+            <h3 className="font-serif text-3xl mb-4">Wedding Atelier</h3>
+            <p className="text-sm text-charcoal/70 mb-6 leading-relaxed">
+              Heritage sherwanis, achkans, bandhgalas and dinner jackets — composed for the
+              landmark moments of distinguished families.
+            </p>
+            <a
+              href="#appointment"
+              className="text-[10px] kerning-loose uppercase border-b border-gold pb-1"
+            >
+              Begin Your Wedding Journey
+            </a>
+          </div>
+        </div>
+
+        <div className="relative flex flex-col justify-end p-12 min-h-[60vh] overflow-hidden border-l border-stone-line">
+          <img
+            src={atelier}
+            alt=""
+            loading="lazy"
+            className="absolute inset-0 w-full h-full object-cover -z-10 opacity-90"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-midnight/80 via-midnight/30 to-transparent -z-10" />
+          <div className="bg-paper p-8 max-w-sm">
+            <p className="text-[10px] kerning-loose text-gold uppercase mb-3">Across Continents</p>
+            <h3 className="font-serif text-3xl mb-4">NRI Concierge</h3>
+            <p className="text-sm text-charcoal/70 mb-6 leading-relaxed">
+              Virtual consultation, global fittings in London, Dubai, Singapore and New York —
+              logistics handled by our private office.
+            </p>
+            <a
+              href="#appointment"
+              className="text-[10px] kerning-loose uppercase border-b border-gold pb-1"
+            >
+              Initiate Private Request
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA — Privé Invitation */}
+      <section id="appointment" className="py-40 bg-paper text-center relative">
+        <div className="max-w-3xl mx-auto px-8">
+          <div className="inline-block p-4 mb-12 border border-gold/30 relative">
+            <span className="absolute -top-1 -left-1 w-2 h-2 bg-gold" />
+            <span className="absolute -top-1 -right-1 w-2 h-2 bg-gold" />
+            <span className="absolute -bottom-1 -left-1 w-2 h-2 bg-gold" />
+            <span className="absolute -bottom-1 -right-1 w-2 h-2 bg-gold" />
+            <p className="text-[10px] kerning-loose text-gold uppercase">Privé Access</p>
+          </div>
+          <h2 className="font-serif text-5xl md:text-7xl mb-12 text-balance">
+            Your Bespoke <br />
+            Legacy Begins.
+          </h2>
+          <p className="text-charcoal/65 max-w-xl mx-auto mb-12 leading-relaxed">
+            All appointments are conducted by invitation. Kindly indicate your preference and our
+            concierge will respond within the day.
+          </p>
+          <div className="flex flex-col md:flex-row gap-6 justify-center">
+            <a
+              href="#"
+              className="bg-midnight text-paper px-12 py-5 text-[10px] kerning-loose uppercase hover:bg-gold hover:text-midnight transition-colors duration-500"
+            >
+              Request Private Appointment
+            </a>
+            <a
+              href="#"
+              className="border border-midnight/15 px-12 py-5 text-[10px] kerning-loose uppercase hover:bg-secondary transition-colors duration-500"
+            >
+              Speak With A Style Advisor
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-secondary py-20 px-8 border-t border-stone-line">
+        <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-12">
+          <div>
+            <p className="font-serif text-2xl">SPANNICK</p>
+            <p className="text-[10px] kerning-loose text-charcoal/45 uppercase mt-2">
+              By Luthras Tailoring House
+            </p>
+            <p className="text-xs text-charcoal/55 mt-6 max-w-xs leading-relaxed">
+              By appointment only. Specialists in bespoke tailoring for India's most
+              distinguished gentlemen since 1924.
+            </p>
+          </div>
+          <div className="flex flex-col sm:flex-row gap-10 sm:gap-16">
+            <div>
+              <p className="text-[10px] kerning-loose text-gold uppercase mb-4">Flagship</p>
+              <p className="text-xs text-charcoal/65 leading-relaxed">
+                Civil Lines, Jaipur
+                <br />
+                Rajasthan, India
+              </p>
+            </div>
+            <div>
+              <p className="text-[10px] kerning-loose text-gold uppercase mb-4">Concierge</p>
+              <p className="text-xs text-charcoal/65 leading-relaxed">
+                concierge@spannick.in
+                <br />
+                +91 141 289 0000
+              </p>
+            </div>
+            <div>
+              <p className="text-[10px] kerning-loose text-gold uppercase mb-4">Direct</p>
+              <p className="text-xs text-charcoal/65 leading-relaxed">
+                WhatsApp Concierge
+                <br />
+                By appointment
+              </p>
+            </div>
+          </div>
+        </div>
+        <div className="max-w-7xl mx-auto mt-16 pt-8 border-t border-stone-line flex flex-col md:flex-row justify-between gap-4">
+          <p className="text-[10px] kerning-loose text-charcoal/35 uppercase">
+            © MMXXIV Spannick. All Rights Reserved.
+          </p>
+          <p className="text-[10px] kerning-loose text-charcoal/35 uppercase">
+            Privacy — Terms — Aftercare
+          </p>
+        </div>
+      </footer>
     </div>
   );
 }
