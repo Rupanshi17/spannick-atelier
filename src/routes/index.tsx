@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import heroPatriarch from "@/assets/hero-patriarch.jpg";
+import heroVideo from "@/assets/hero-video.mp4.asset.json";
 import lapelStitch from "@/assets/lapel-stitch.jpg";
 import groomIvory from "@/assets/groom-ivory.jpg";
 import blackTie from "@/assets/black-tie.jpg";
@@ -56,14 +57,17 @@ function Index() {
 
       {/* Hero */}
       <section className="relative h-screen flex flex-col justify-center items-center overflow-hidden bg-midnight">
-        <div className="absolute inset-0 opacity-60 animate-reveal-fade">
-          <img
-            src={heroPatriarch}
-            alt="A distinguished gentleman in a bespoke navy bandhgala in a Jaipur haveli"
-            width={1920}
-            height={1280}
-            className="w-full h-full object-cover animate-hero-zoom"
+        <div className="absolute inset-0 opacity-70 animate-reveal-fade">
+          <video
+            src={heroVideo.url}
+            poster={heroPatriarch}
+            autoPlay
+            muted
+            loop
+            playsInline
+            className="w-full h-full object-cover"
           />
+          <div className="absolute inset-0 bg-gradient-to-b from-midnight/40 via-transparent to-midnight/70" />
         </div>
 
         <div className="relative z-10 text-center px-4 animate-reveal-up">
