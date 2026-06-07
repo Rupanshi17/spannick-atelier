@@ -6,6 +6,7 @@ import groomIvory from "@/assets/groom-ivory.jpg";
 import blackTie from "@/assets/black-tie.jpg";
 import cufflinks from "@/assets/cufflinks.jpg";
 import atelier from "@/assets/atelier.jpg";
+import { WelcomeIntro } from "@/components/WelcomeIntro";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -31,16 +32,17 @@ export const Route = createFileRoute("/")({
 function Index() {
   return (
     <div className="bg-paper text-charcoal font-sans">
+      <WelcomeIntro />
       {/* Texture atmosphere */}
-      <div className="fixed inset-0 texture-overlay z-50" />
+      <div className="fixed inset-0 texture-overlay z-50 pointer-events-none" />
 
       {/* Navigation */}
-      <nav className="fixed top-0 w-full z-40 flex justify-between items-center px-8 py-6 mix-blend-difference text-paper">
-        <div className="text-[10px] kerning-loose font-medium uppercase">
-          Est. 1924 — Jaipur
+      <nav className="fixed top-0 w-full z-40 flex justify-between items-center px-5 sm:px-8 py-4 sm:py-6 mix-blend-difference text-paper">
+        <div className="text-[9px] sm:text-[10px] kerning-loose font-medium uppercase">
+          Est. 1924
         </div>
         <div className="absolute left-1/2 -translate-x-1/2">
-          <span className="font-serif text-2xl tracking-tight">SPANNICK</span>
+          <span className="font-serif text-xl sm:text-2xl tracking-tight">SPANNICK</span>
         </div>
         <div className="flex gap-8 items-center">
           <a href="#house" className="hidden md:inline text-[10px] kerning-loose uppercase">
