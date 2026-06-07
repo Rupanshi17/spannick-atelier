@@ -6,6 +6,7 @@ import groomIvory from "@/assets/groom-ivory.jpg";
 import blackTie from "@/assets/black-tie.jpg";
 import cufflinks from "@/assets/cufflinks.jpg";
 import atelier from "@/assets/atelier.jpg";
+import { WelcomeIntro } from "@/components/WelcomeIntro";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -31,16 +32,17 @@ export const Route = createFileRoute("/")({
 function Index() {
   return (
     <div className="bg-paper text-charcoal font-sans">
+      <WelcomeIntro />
       {/* Texture atmosphere */}
-      <div className="fixed inset-0 texture-overlay z-50" />
+      <div className="fixed inset-0 texture-overlay z-50 pointer-events-none" />
 
       {/* Navigation */}
-      <nav className="fixed top-0 w-full z-40 flex justify-between items-center px-8 py-6 mix-blend-difference text-paper">
-        <div className="text-[10px] kerning-loose font-medium uppercase">
-          Est. 1924 — Jaipur
+      <nav className="fixed top-0 w-full z-40 flex justify-between items-center px-5 sm:px-8 py-4 sm:py-6 mix-blend-difference text-paper">
+        <div className="text-[9px] sm:text-[10px] kerning-loose font-medium uppercase">
+          Est. 1924
         </div>
         <div className="absolute left-1/2 -translate-x-1/2">
-          <span className="font-serif text-2xl tracking-tight">SPANNICK</span>
+          <span className="font-serif text-xl sm:text-2xl tracking-tight">SPANNICK</span>
         </div>
         <div className="flex gap-8 items-center">
           <a href="#house" className="hidden md:inline text-[10px] kerning-loose uppercase">
@@ -48,9 +50,9 @@ function Index() {
           </a>
           <a
             href="#appointment"
-            className="px-5 py-2 border border-paper/25 text-[10px] kerning-loose uppercase backdrop-blur-md hover:bg-paper hover:text-midnight transition-colors duration-500"
+            className="px-3 sm:px-5 py-1.5 sm:py-2 border border-paper/25 text-[9px] sm:text-[10px] kerning-loose uppercase backdrop-blur-md hover:bg-paper hover:text-midnight transition-colors duration-500"
           >
-            Reserve Suite
+            Reserve
           </a>
         </div>
       </nav>
@@ -70,26 +72,26 @@ function Index() {
           <div className="absolute inset-0 bg-gradient-to-b from-midnight/40 via-transparent to-midnight/70" />
         </div>
 
-        <div className="relative z-10 text-center px-4 animate-reveal-up">
-          <h2 className="text-gold text-[10px] kerning-loose uppercase mb-6">
+        <div className="relative z-10 text-center px-5 animate-reveal-up">
+          <h2 className="text-gold text-[9px] sm:text-[10px] kerning-loose uppercase mb-4 sm:mb-6">
             The Tailor to the Republic
           </h2>
-          <h1 className="font-serif text-5xl md:text-8xl text-paper leading-tight mb-8">
+          <h1 className="font-serif text-4xl sm:text-6xl md:text-8xl text-paper leading-[1.05] mb-8">
             Spannick <span className="italic font-normal">by</span> Luthras
           </h1>
           <div className="flex justify-center">
-            <div className="w-px h-16 bg-gold/40" />
+            <div className="w-px h-12 sm:h-16 bg-gold/40" />
           </div>
         </div>
 
         {/* Pattern marker */}
-        <div className="absolute bottom-12 left-12 border-l border-gold/40 pl-4 py-2 z-10">
-          <p className="text-[10px] text-gold/70 uppercase kerning-loose mb-1">Pattern No.</p>
-          <p className="text-paper/80 font-serif">JL-001 / MMXXIV</p>
+        <div className="absolute bottom-6 left-5 sm:bottom-12 sm:left-12 border-l border-gold/40 pl-3 sm:pl-4 py-1 sm:py-2 z-10">
+          <p className="text-[9px] sm:text-[10px] text-gold/70 uppercase kerning-loose mb-1">Pattern No.</p>
+          <p className="text-paper/80 font-serif text-xs sm:text-base">JL-001 / MMXXIV</p>
         </div>
-        <div className="absolute bottom-12 right-12 text-right z-10">
-          <p className="text-[10px] text-gold/70 uppercase kerning-loose mb-1">Chapter I</p>
-          <p className="text-paper/80 font-serif italic">The Arrival</p>
+        <div className="absolute bottom-6 right-5 sm:bottom-12 sm:right-12 text-right z-10">
+          <p className="text-[9px] sm:text-[10px] text-gold/70 uppercase kerning-loose mb-1">Chapter I</p>
+          <p className="text-paper/80 font-serif italic text-xs sm:text-base">The Arrival</p>
         </div>
       </section>
 
