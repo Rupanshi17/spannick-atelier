@@ -206,7 +206,7 @@ function Index() {
       </section>
 
       {/* How Your Suit Is Made */}
-      <section id="journey" className="bg-paper py-32 px-8 border-t border-stone-line">
+      <section id="journey" className="bg-paper py-20 sm:py-32 px-5 sm:px-8 border-t border-stone-line">
         <div className="max-w-7xl mx-auto">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-20 gap-6">
             <h2 className="font-serif text-4xl md:text-6xl">
