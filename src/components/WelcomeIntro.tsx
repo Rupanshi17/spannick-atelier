@@ -67,7 +67,7 @@ export function WelcomeIntro() {
                 </g>
               </svg>
               <p className="text-gold text-[10px] tracking-[0.5em] uppercase">
-                Est · MCMXXIV
+                Est · MCMXCIV
               </p>
               <p className="text-paper/60 font-serif italic text-xs mt-2 tracking-wide">
                 Jaipur
