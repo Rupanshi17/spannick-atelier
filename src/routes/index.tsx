@@ -431,9 +431,9 @@ function Index() {
             className="absolute inset-0 w-full h-full object-cover -z-10 opacity-90"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-midnight/80 via-midnight/30 to-transparent -z-10" />
-          <div className="bg-paper p-8 max-w-sm">
+          <div className="bg-paper p-6 sm:p-8 max-w-sm">
             <p className="text-[10px] kerning-loose text-gold uppercase mb-3">For The Occasion</p>
-            <h3 className="font-serif text-3xl mb-4">Wedding Atelier</h3>
+            <h3 className="font-serif text-2xl sm:text-3xl mb-4">Wedding Atelier</h3>
             <p className="text-sm text-charcoal/70 mb-6 leading-relaxed">
               Heritage sherwanis, achkans, bandhgalas and dinner jackets — composed for the
               landmark moments of distinguished families.
@@ -447,7 +447,7 @@ function Index() {
           </div>
         </div>
 
-        <div className="relative flex flex-col justify-end p-12 min-h-[60vh] overflow-hidden border-l border-stone-line">
+        <div className="relative flex flex-col justify-end p-6 sm:p-12 min-h-[55vh] sm:min-h-[60vh] overflow-hidden border-t md:border-t-0 md:border-l border-stone-line">
           <img
             src={atelier}
             alt=""
@@ -455,9 +455,9 @@ function Index() {
             className="absolute inset-0 w-full h-full object-cover -z-10 opacity-90"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-midnight/80 via-midnight/30 to-transparent -z-10" />
-          <div className="bg-paper p-8 max-w-sm">
+          <div className="bg-paper p-6 sm:p-8 max-w-sm">
             <p className="text-[10px] kerning-loose text-gold uppercase mb-3">Across Continents</p>
-            <h3 className="font-serif text-3xl mb-4">NRI Concierge</h3>
+            <h3 className="font-serif text-2xl sm:text-3xl mb-4">NRI Concierge</h3>
             <p className="text-sm text-charcoal/70 mb-6 leading-relaxed">
               Virtual consultation, global fittings in London, Dubai, Singapore and New York —
               logistics handled by our private office.
