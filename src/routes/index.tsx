@@ -226,10 +226,10 @@ function Index() {
             ].map(([n, t, b]) => (
               <div
                 key={n}
-                className="p-10 border-b md:border-b-0 md:border-r border-stone-line last:border-r-0 hover:bg-stone-line/30 transition-colors duration-500"
+                className="p-7 sm:p-10 border-b md:border-b-0 md:border-r border-stone-line last:border-r-0 hover:bg-stone-line/30 transition-colors duration-500"
               >
-                <div className="text-[10px] kerning-loose mb-12 text-gold">{n}</div>
-                <h3 className="font-serif text-2xl mb-4">{t}</h3>
+                <div className="text-[10px] kerning-loose mb-6 sm:mb-12 text-gold">{n}</div>
+                <h3 className="font-serif text-xl sm:text-2xl mb-3 sm:mb-4">{t}</h3>
                 <p className="text-sm text-charcoal/65 leading-relaxed">{b}</p>
               </div>
             ))}
