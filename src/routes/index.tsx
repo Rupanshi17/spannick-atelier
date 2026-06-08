@@ -19,15 +19,48 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "A century of bespoke tailoring from Jaipur, dressing India's most distinguished gentlemen. Private consultations by appointment.",
+          "Bespoke tailoring from Jaipur since 1994. Two-piece suits from ₹10,000. Dressing India's most distinguished gentlemen — by appointment only.",
       },
       { property: "og:title", content: "Spannick by Luthras — Bespoke Tailoring House" },
       {
         property: "og:description",
         content:
-          "A century of bespoke tailoring from Jaipur, dressing India's most distinguished gentlemen.",
+          "Bespoke tailoring from Jaipur since 1994. Dressing India's most distinguished gentlemen.",
       },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: "/" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Spannick by Luthras — Bespoke Tailoring House" },
+      {
+        name: "twitter:description",
+        content:
+          "Bespoke tailoring from Jaipur since 1994. By appointment only.",
+      },
+    ],
+    links: [
+      { rel: "canonical", href: "/" },
+    ],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "ClothingStore",
+          name: "Spannick by Luthras",
+          description:
+            "Bespoke tailoring house in Jaipur. Established 1994. By appointment only.",
+          foundingDate: "1994",
+          address: {
+            "@type": "PostalAddress",
+            streetAddress: "Civil Lines",
+            addressLocality: "Jaipur",
+            postalCode: "302006",
+            addressRegion: "Rajasthan",
+            addressCountry: "IN",
+          },
+          priceRange: "₹₹₹",
+        }),
+      },
     ],
   }),
   component: Index,
