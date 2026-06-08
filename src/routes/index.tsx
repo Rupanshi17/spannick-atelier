@@ -7,6 +7,10 @@ import blackTie from "@/assets/black-tie.jpg";
 import cufflinks from "@/assets/cufflinks.jpg";
 import atelier from "@/assets/atelier.jpg";
 import { WelcomeIntro } from "@/components/WelcomeIntro";
+import patronAnurag from "@/assets/patron-anurag.jpg.asset.json";
+import patronOmBirla1 from "@/assets/patron-ombirla1.jpg.asset.json";
+import patronOmBirla2 from "@/assets/patron-ombirla2.jpg.asset.json";
+import patronAtelier from "@/assets/patron-atelier.jpg.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -37,7 +41,7 @@ function Index() {
       <div className="fixed inset-0 texture-overlay z-50 pointer-events-none" />
 
       {/* Navigation */}
-      <nav className="fixed top-0 w-full z-40 flex justify-between items-center px-5 sm:px-8 py-4 sm:py-6 mix-blend-difference text-paper">
+      <nav className="fixed top-0 w-full z-40 flex justify-between items-center px-5 sm:px-8 py-4 sm:py-6 text-paper bg-midnight/30 backdrop-blur-md border-b border-paper/10">
         <div className="text-[9px] sm:text-[10px] kerning-loose font-medium uppercase">
           Est. 1924
         </div>
