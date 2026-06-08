@@ -128,20 +128,20 @@ function Index() {
       </section>
 
       {/* The House — Editorial Composition */}
-      <section id="house" className="py-32 px-8 max-w-7xl mx-auto">
-        <div className="grid grid-cols-12 gap-8 items-end mb-32">
+      <section id="house" className="py-20 sm:py-32 px-5 sm:px-8 max-w-7xl mx-auto">
+        <div className="grid grid-cols-12 gap-6 sm:gap-8 items-end mb-20 sm:mb-32">
           <div className="col-span-12 lg:col-span-5">
-            <h3 className="text-[10px] kerning-loose text-gold uppercase mb-8">
+            <h3 className="text-[10px] kerning-loose text-gold uppercase mb-6 sm:mb-8">
               The Anatomy of Influence
             </h3>
-            <p className="font-serif text-3xl md:text-5xl leading-tight mb-12 text-balance">
+            <p className="font-serif text-[28px] leading-[1.15] sm:text-3xl md:text-5xl sm:leading-tight mb-8 sm:mb-12 text-balance">
               Where heritage meets{" "}
               <span className="italic underline decoration-gold/40 underline-offset-8">
                 unrivalled authority
               </span>
               .
             </p>
-            <p className="text-charcoal/70 leading-relaxed max-w-md mb-10 text-pretty">
+            <p className="text-charcoal/70 leading-relaxed max-w-md mb-8 sm:mb-10 text-pretty text-sm sm:text-base">
               Our Jaipur-rooted craftsmanship is not about the stitch alone. It is about the
               presence required for the boardroom, the parliament, and the altar — earned, never
               announced.
@@ -154,7 +154,7 @@ function Index() {
             </a>
           </div>
 
-          <div className="col-span-12 lg:col-span-7 relative">
+          <div className="col-span-12 lg:col-span-7 relative mt-10 lg:mt-0">
             <div className="relative aspect-[4/5] w-full overflow-hidden">
               <img
                 src={lapelStitch}
@@ -165,9 +165,9 @@ function Index() {
                 className="w-full h-full object-cover"
               />
             </div>
-            <div className="absolute -bottom-8 -left-8 bg-midnight p-8 text-paper max-w-xs shadow-2xl">
+            <div className="absolute -bottom-4 left-4 right-4 sm:-bottom-8 sm:-left-8 sm:right-auto bg-midnight p-5 sm:p-8 text-paper sm:max-w-xs shadow-2xl">
               <p className="text-[10px] kerning-loose text-gold uppercase mb-2">Signature</p>
-              <p className="font-serif text-lg leading-snug">
+              <p className="font-serif text-base sm:text-lg leading-snug">
                 The 'Luthra' Hand-Roll Lapel
               </p>
             </div>
@@ -175,7 +175,7 @@ function Index() {
         </div>
 
         {/* Three pillars */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-16 py-24 border-t border-stone-line">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-10 sm:gap-16 pt-16 sm:py-24 border-t border-stone-line">
           {[
             {
               num: "01. Private Suite",
