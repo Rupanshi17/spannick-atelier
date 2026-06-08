@@ -229,6 +229,116 @@ function Index() {
         </div>
       </section>
 
+      {/* Distinguished Patrons — editorial portrait grid */}
+      <section className="bg-paper py-24 sm:py-32 px-5 sm:px-8 border-b border-stone-line">
+        <div className="max-w-7xl mx-auto">
+          <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 sm:mb-20 gap-6">
+            <div>
+              <p className="text-[10px] kerning-loose text-gold uppercase mb-4">
+                By Appointment to the Distinguished
+              </p>
+              <h2 className="font-serif text-3xl sm:text-5xl md:text-6xl leading-tight">
+                Dressing the <span className="italic">Republic's</span>
+                <br />
+                most discerning gentlemen.
+              </h2>
+            </div>
+            <p className="text-xs sm:text-sm text-charcoal/60 max-w-xs leading-relaxed">
+              Out of respect for our patrons, names are referenced only as a
+              matter of public record. Privacy is the foundation of our house.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-10">
+            {[
+              {
+                img: patronAnurag.url,
+                name: "Shri Anurag Thakur",
+                role: "Union Minister · Government of India",
+                note: "Fitted at the Jaipur atelier",
+              },
+              {
+                img: patronOmBirla1.url,
+                name: "Shri Om Birla",
+                role: "Hon'ble Speaker · Lok Sabha",
+                note: "Private consultation, New Delhi",
+              },
+              {
+                img: patronOmBirla2.url,
+                name: "A State Dignitary",
+                role: "In conversation with the House",
+                note: "Civil Lines residence",
+              },
+              {
+                img: patronAtelier.url,
+                name: "The Atelier",
+                role: "Final fitting · Bandhgala in Midnight Wool",
+                note: "Spannick House, Jaipur",
+              },
+            ].map((p, i) => (
+              <figure key={p.name} className={i % 2 === 1 ? "md:translate-y-12" : ""}>
+                <div className="relative w-full aspect-[4/5] overflow-hidden bg-midnight">
+                  <img
+                    src={p.img}
+                    alt={`${p.name} — ${p.role}`}
+                    loading="lazy"
+                    className="w-full h-full object-cover transition-transform duration-[1500ms] hover:scale-[1.03]"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-midnight/30 via-transparent to-transparent pointer-events-none" />
+                </div>
+                <figcaption className="mt-5 flex items-start justify-between gap-6 border-t border-stone-line pt-4">
+                  <div>
+                    <p className="font-serif text-lg sm:text-xl">{p.name}</p>
+                    <p className="text-[10px] sm:text-xs kerning-loose text-charcoal/60 uppercase mt-1">
+                      {p.role}
+                    </p>
+                  </div>
+                  <p className="text-[9px] sm:text-[10px] kerning-loose text-gold uppercase text-right whitespace-nowrap mt-1">
+                    {p.note}
+                  </p>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+
+          <div className="mt-16 sm:mt-24 pt-10 border-t border-stone-line flex flex-wrap justify-center gap-x-10 sm:gap-x-16 gap-y-4 text-center">
+            {[
+              ["1924", "Founded · Civil Lines, Jaipur"],
+              ["07", "Master Cutters in Residence"],
+              ["3,400+", "Bespoke Wardrobes Composed"],
+              ["27", "Cities Visited Annually"],
+            ].map(([num, label]) => (
+              <div key={label as string} className="min-w-[140px]">
+                <p className="font-serif text-2xl sm:text-4xl text-midnight">{num}</p>
+                <p className="text-[9px] sm:text-[10px] kerning-loose text-charcoal/55 uppercase mt-2">
+                  {label}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* As Featured In — press strip */}
+      <section className="bg-midnight py-16 px-5 sm:px-8 border-y border-paper/10">
+        <div className="max-w-7xl mx-auto text-center">
+          <p className="text-[10px] kerning-loose text-gold uppercase mb-8">
+            As Documented In
+          </p>
+          <div className="flex flex-wrap justify-center items-center gap-x-10 sm:gap-x-16 gap-y-6 font-serif text-paper/70 text-lg sm:text-2xl italic">
+            <span>Vogue India</span>
+            <span className="text-paper/20">·</span>
+            <span>GQ</span>
+            <span className="text-paper/20">·</span>
+            <span>The Voice of Fashion</span>
+            <span className="text-paper/20">·</span>
+            <span>Architectural Digest</span>
+            <span className="text-paper/20">·</span>
+            <span>Harper's Bazaar</span>
+          </div>
+        </div>
+      </section>
+
       {/* Editorial Gallery: Groom's Registry */}
       <section className="bg-midnight py-32 overflow-hidden">
         <div className="px-8 mb-20 flex flex-col md:flex-row justify-between items-start md:items-end gap-6 max-w-7xl mx-auto">
@@ -330,6 +440,119 @@ function Index() {
             >
               Initiate Private Request
             </a>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ — addressing patron concerns */}
+      <section className="bg-paper py-24 sm:py-32 px-5 sm:px-8 border-t border-stone-line">
+        <div className="max-w-5xl mx-auto">
+          <div className="text-center mb-16">
+            <p className="text-[10px] kerning-loose text-gold uppercase mb-4">
+              Questions of the Considered Gentleman
+            </p>
+            <h2 className="font-serif text-3xl sm:text-5xl md:text-6xl">
+              Before your <span className="italic">first</span> appointment.
+            </h2>
+          </div>
+          <div className="divide-y divide-stone-line border-t border-b border-stone-line">
+            {[
+              {
+                q: "How does the bespoke commission begin?",
+                a: "An initial dialogue — in person at our Jaipur atelier, at your residence, or virtually for international patrons. We discuss occasion, lifestyle, and intent before a single measurement is taken.",
+              },
+              {
+                q: "What is the investment for a Spannick commission?",
+                a: "A bespoke two-piece begins at ₹1,85,000. Sherwanis and ceremonial commissions are quoted on consultation, scaled to cloth selection, embellishment, and complexity.",
+              },
+              {
+                q: "How long is the typical commission?",
+                a: "Six to ten weeks from first measurement to delivery, including two fittings. Wedding wardrobes are accepted with a minimum of twelve weeks' notice.",
+              },
+              {
+                q: "Do you travel for fittings?",
+                a: "Yes. Our Master Cutter visits London, Dubai, Singapore, New York, and Mumbai on a private rotation. NRI patrons are notified of upcoming travel dates by the concierge.",
+              },
+              {
+                q: "Is my appointment confidential?",
+                a: "Absolutely. Discretion is the founding principle of the house. No client is photographed, named, or referenced without express written consent.",
+              },
+            ].map((item) => (
+              <details key={item.q} className="group py-6 sm:py-8 cursor-pointer">
+                <summary className="flex justify-between items-start gap-6 list-none">
+                  <span className="font-serif text-lg sm:text-2xl text-midnight pr-4">
+                    {item.q}
+                  </span>
+                  <span className="text-gold text-2xl font-serif leading-none transition-transform group-open:rotate-45 shrink-0">
+                    +
+                  </span>
+                </summary>
+                <p className="mt-4 text-sm sm:text-base text-charcoal/70 leading-relaxed max-w-3xl">
+                  {item.a}
+                </p>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Visit the Atelier */}
+      <section className="bg-midnight text-paper py-24 sm:py-32 px-5 sm:px-8">
+        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 sm:gap-20 items-center">
+          <div>
+            <p className="text-[10px] kerning-loose text-gold uppercase mb-6">
+              The Flagship
+            </p>
+            <h2 className="font-serif text-3xl sm:text-5xl md:text-6xl mb-8 leading-tight">
+              An afternoon at the <span className="italic">Spannick</span> house.
+            </h2>
+            <p className="text-paper/70 leading-relaxed mb-10 max-w-md">
+              A restored haveli on Civil Lines. Cloth libraries, private fitting
+              suites, and a tea service from our patron's preferred estates.
+              Visits are received strictly by prior appointment.
+            </p>
+            <div className="grid grid-cols-2 gap-8 mb-10 border-t border-paper/15 pt-8">
+              <div>
+                <p className="text-[10px] kerning-loose text-gold uppercase mb-2">
+                  Address
+                </p>
+                <p className="font-serif text-base sm:text-lg leading-snug">
+                  Civil Lines<br />Jaipur 302006<br />Rajasthan
+                </p>
+              </div>
+              <div>
+                <p className="text-[10px] kerning-loose text-gold uppercase mb-2">
+                  Hours
+                </p>
+                <p className="font-serif text-base sm:text-lg leading-snug">
+                  Tue – Sat<br />11:00 – 19:00<br />
+                  <span className="text-paper/50 text-sm italic">By appointment</span>
+                </p>
+              </div>
+            </div>
+            <a
+              href="#appointment"
+              className="inline-block border-b border-gold pb-2 text-[10px] kerning-loose uppercase hover:text-gold transition-colors"
+            >
+              Reserve a Private Visit
+            </a>
+          </div>
+          <div className="relative aspect-[4/5] overflow-hidden">
+            <img
+              src={patronAtelier.url}
+              alt="Inside the Spannick atelier — Jaipur"
+              loading="lazy"
+              className="w-full h-full object-cover grayscale"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-midnight/60 to-transparent" />
+            <div className="absolute bottom-6 left-6 right-6 flex justify-between items-end text-paper">
+              <p className="font-serif italic text-sm sm:text-base">
+                "The room remembers every gentleman it has dressed."
+              </p>
+              <p className="text-[9px] kerning-loose uppercase text-gold whitespace-nowrap">
+                Est. 1924
+              </p>
+            </div>
           </div>
         </div>
       </section>
