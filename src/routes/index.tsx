@@ -19,15 +19,48 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "A century of bespoke tailoring from Jaipur, dressing India's most distinguished gentlemen. Private consultations by appointment.",
+          "Bespoke tailoring from Jaipur since 1994. Two-piece suits from ₹10,000. Dressing India's most distinguished gentlemen — by appointment only.",
       },
       { property: "og:title", content: "Spannick by Luthras — Bespoke Tailoring House" },
       {
         property: "og:description",
         content:
-          "A century of bespoke tailoring from Jaipur, dressing India's most distinguished gentlemen.",
+          "Bespoke tailoring from Jaipur since 1994. Dressing India's most distinguished gentlemen.",
       },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: "/" },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Spannick by Luthras — Bespoke Tailoring House" },
+      {
+        name: "twitter:description",
+        content:
+          "Bespoke tailoring from Jaipur since 1994. By appointment only.",
+      },
+    ],
+    links: [
+      { rel: "canonical", href: "/" },
+    ],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "ClothingStore",
+          name: "Spannick by Luthras",
+          description:
+            "Bespoke tailoring house in Jaipur. Established 1994. By appointment only.",
+          foundingDate: "1994",
+          address: {
+            "@type": "PostalAddress",
+            streetAddress: "Civil Lines",
+            addressLocality: "Jaipur",
+            postalCode: "302006",
+            addressRegion: "Rajasthan",
+            addressCountry: "IN",
+          },
+          priceRange: "₹₹₹",
+        }),
+      },
     ],
   }),
   component: Index,
@@ -95,20 +128,20 @@ function Index() {
       </section>
 
       {/* The House — Editorial Composition */}
-      <section id="house" className="py-32 px-8 max-w-7xl mx-auto">
-        <div className="grid grid-cols-12 gap-8 items-end mb-32">
+      <section id="house" className="py-20 sm:py-32 px-5 sm:px-8 max-w-7xl mx-auto">
+        <div className="grid grid-cols-12 gap-6 sm:gap-8 items-end mb-20 sm:mb-32">
           <div className="col-span-12 lg:col-span-5">
-            <h3 className="text-[10px] kerning-loose text-gold uppercase mb-8">
+            <h3 className="text-[10px] kerning-loose text-gold uppercase mb-6 sm:mb-8">
               The Anatomy of Influence
             </h3>
-            <p className="font-serif text-3xl md:text-5xl leading-tight mb-12 text-balance">
+            <p className="font-serif text-[28px] leading-[1.15] sm:text-3xl md:text-5xl sm:leading-tight mb-8 sm:mb-12 text-balance">
               Where heritage meets{" "}
               <span className="italic underline decoration-gold/40 underline-offset-8">
                 unrivalled authority
               </span>
               .
             </p>
-            <p className="text-charcoal/70 leading-relaxed max-w-md mb-10 text-pretty">
+            <p className="text-charcoal/70 leading-relaxed max-w-md mb-8 sm:mb-10 text-pretty text-sm sm:text-base">
               Our Jaipur-rooted craftsmanship is not about the stitch alone. It is about the
               presence required for the boardroom, the parliament, and the altar — earned, never
               announced.
@@ -121,7 +154,7 @@ function Index() {
             </a>
           </div>
 
-          <div className="col-span-12 lg:col-span-7 relative">
+          <div className="col-span-12 lg:col-span-7 relative mt-10 lg:mt-0">
             <div className="relative aspect-[4/5] w-full overflow-hidden">
               <img
                 src={lapelStitch}
@@ -132,9 +165,9 @@ function Index() {
                 className="w-full h-full object-cover"
               />
             </div>
-            <div className="absolute -bottom-8 -left-8 bg-midnight p-8 text-paper max-w-xs shadow-2xl">
+            <div className="absolute -bottom-4 left-4 right-4 sm:-bottom-8 sm:-left-8 sm:right-auto bg-midnight p-5 sm:p-8 text-paper sm:max-w-xs shadow-2xl">
               <p className="text-[10px] kerning-loose text-gold uppercase mb-2">Signature</p>
-              <p className="font-serif text-lg leading-snug">
+              <p className="font-serif text-base sm:text-lg leading-snug">
                 The 'Luthra' Hand-Roll Lapel
               </p>
             </div>
@@ -142,7 +175,7 @@ function Index() {
         </div>
 
         {/* Three pillars */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-16 py-24 border-t border-stone-line">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-10 sm:gap-16 pt-16 sm:py-24 border-t border-stone-line">
           {[
             {
               num: "01. Private Suite",
@@ -173,7 +206,7 @@ function Index() {
       </section>
 
       {/* How Your Suit Is Made */}
-      <section id="journey" className="bg-paper py-32 px-8 border-t border-stone-line">
+      <section id="journey" className="bg-paper py-20 sm:py-32 px-5 sm:px-8 border-t border-stone-line">
         <div className="max-w-7xl mx-auto">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-20 gap-6">
             <h2 className="font-serif text-4xl md:text-6xl">
@@ -193,10 +226,10 @@ function Index() {
             ].map(([n, t, b]) => (
               <div
                 key={n}
-                className="p-10 border-b md:border-b-0 md:border-r border-stone-line last:border-r-0 hover:bg-stone-line/30 transition-colors duration-500"
+                className="p-7 sm:p-10 border-b md:border-b-0 md:border-r border-stone-line last:border-r-0 hover:bg-stone-line/30 transition-colors duration-500"
               >
-                <div className="text-[10px] kerning-loose mb-12 text-gold">{n}</div>
-                <h3 className="font-serif text-2xl mb-4">{t}</h3>
+                <div className="text-[10px] kerning-loose mb-6 sm:mb-12 text-gold">{n}</div>
+                <h3 className="font-serif text-xl sm:text-2xl mb-3 sm:mb-4">{t}</h3>
                 <p className="text-sm text-charcoal/65 leading-relaxed">{b}</p>
               </div>
             ))}
@@ -206,7 +239,7 @@ function Index() {
 
       {/* Clientele prestige strip */}
       <section className="py-12 border-y border-stone-line bg-paper">
-        <div className="max-w-7xl mx-auto px-8 flex flex-wrap justify-center gap-x-12 gap-y-4">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 flex flex-wrap justify-center gap-x-8 sm:gap-x-12 gap-y-3 sm:gap-y-4">
           {[
             "Industrial Houses",
             "State Dignitaries",
@@ -335,9 +368,9 @@ function Index() {
       </section>
 
       {/* Editorial Gallery: Groom's Registry */}
-      <section className="bg-midnight py-32 overflow-hidden">
-        <div className="px-8 mb-20 flex flex-col md:flex-row justify-between items-start md:items-end gap-6 max-w-7xl mx-auto">
-          <h2 className="font-serif text-4xl md:text-6xl text-paper">
+      <section className="bg-midnight py-20 sm:py-32 overflow-hidden">
+        <div className="px-5 sm:px-8 mb-12 sm:mb-20 flex flex-col md:flex-row justify-between items-start md:items-end gap-4 sm:gap-6 max-w-7xl mx-auto">
+          <h2 className="font-serif text-3xl sm:text-4xl md:text-6xl text-paper">
             The <span className="italic">Groom's</span> Registry
           </h2>
           <p className="text-[10px] kerning-loose text-gold uppercase max-w-xs md:text-right">
@@ -345,7 +378,7 @@ function Index() {
           </p>
         </div>
 
-        <div className="flex gap-8 px-8 overflow-x-auto pb-12 snap-x scroll-px-8">
+        <div className="flex gap-5 sm:gap-8 px-5 sm:px-8 overflow-x-auto pb-12 snap-x scroll-px-5 sm:scroll-px-8">
           {[
             { img: groomIvory, label: "Ivory Silk Sherwani", title: "The Raj Palace Wedding", offset: false },
             { img: blackTie, label: "Black Tie Authority", title: "Evening of the Industrialists", offset: true },
@@ -353,7 +386,7 @@ function Index() {
           ].map((g) => (
             <figure
               key={g.title}
-              className={`min-w-[340px] md:min-w-[420px] snap-center ${g.offset ? "md:translate-y-12" : ""}`}
+              className={`min-w-[260px] sm:min-w-[340px] md:min-w-[420px] snap-center ${g.offset ? "md:translate-y-12" : ""}`}
             >
               <div className="w-full aspect-[2/3] overflow-hidden">
                 <img
@@ -367,7 +400,7 @@ function Index() {
               </div>
               <figcaption className="mt-4">
                 <p className="text-[10px] kerning-loose text-gold uppercase mb-1">{g.label}</p>
-                <p className="font-serif text-paper text-lg">{g.title}</p>
+                <p className="font-serif text-paper text-base sm:text-lg">{g.title}</p>
               </figcaption>
             </figure>
           ))}
@@ -375,10 +408,10 @@ function Index() {
       </section>
 
       {/* Testimonial — editorial pull-quote */}
-      <section className="py-32 px-8 bg-paper">
+      <section className="py-20 sm:py-32 px-5 sm:px-8 bg-paper">
         <div className="max-w-4xl mx-auto text-center">
-          <p className="text-gold font-serif text-5xl leading-none mb-8">&ldquo;</p>
-          <blockquote className="font-serif italic text-2xl md:text-4xl leading-snug text-charcoal text-balance mb-12">
+          <p className="text-gold font-serif text-5xl leading-none mb-6 sm:mb-8">&ldquo;</p>
+          <blockquote className="font-serif italic text-xl sm:text-2xl md:text-4xl leading-snug text-charcoal text-balance mb-10 sm:mb-12">
             Three generations of my family have been dressed at Spannick. They do not sell suits.
             They confer presence.
           </blockquote>
@@ -390,7 +423,7 @@ function Index() {
 
       {/* Wedding & NRI dual panel */}
       <section className="grid grid-cols-1 md:grid-cols-2 border-t border-stone-line">
-        <div className="relative flex flex-col justify-end p-12 min-h-[60vh] overflow-hidden">
+        <div className="relative flex flex-col justify-end p-6 sm:p-12 min-h-[55vh] sm:min-h-[60vh] overflow-hidden">
           <img
             src={groomIvory.url}
             alt=""
@@ -398,9 +431,9 @@ function Index() {
             className="absolute inset-0 w-full h-full object-cover -z-10 opacity-90"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-midnight/80 via-midnight/30 to-transparent -z-10" />
-          <div className="bg-paper p-8 max-w-sm">
+          <div className="bg-paper p-6 sm:p-8 max-w-sm">
             <p className="text-[10px] kerning-loose text-gold uppercase mb-3">For The Occasion</p>
-            <h3 className="font-serif text-3xl mb-4">Wedding Atelier</h3>
+            <h3 className="font-serif text-2xl sm:text-3xl mb-4">Wedding Atelier</h3>
             <p className="text-sm text-charcoal/70 mb-6 leading-relaxed">
               Heritage sherwanis, achkans, bandhgalas and dinner jackets — composed for the
               landmark moments of distinguished families.
@@ -414,7 +447,7 @@ function Index() {
           </div>
         </div>
 
-        <div className="relative flex flex-col justify-end p-12 min-h-[60vh] overflow-hidden border-l border-stone-line">
+        <div className="relative flex flex-col justify-end p-6 sm:p-12 min-h-[55vh] sm:min-h-[60vh] overflow-hidden border-t md:border-t-0 md:border-l border-stone-line">
           <img
             src={atelier}
             alt=""
@@ -422,9 +455,9 @@ function Index() {
             className="absolute inset-0 w-full h-full object-cover -z-10 opacity-90"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-midnight/80 via-midnight/30 to-transparent -z-10" />
-          <div className="bg-paper p-8 max-w-sm">
+          <div className="bg-paper p-6 sm:p-8 max-w-sm">
             <p className="text-[10px] kerning-loose text-gold uppercase mb-3">Across Continents</p>
-            <h3 className="font-serif text-3xl mb-4">NRI Concierge</h3>
+            <h3 className="font-serif text-2xl sm:text-3xl mb-4">NRI Concierge</h3>
             <p className="text-sm text-charcoal/70 mb-6 leading-relaxed">
               Virtual consultation, global fittings in London, Dubai, Singapore and New York —
               logistics handled by our private office.
@@ -553,33 +586,33 @@ function Index() {
       </section>
 
       {/* CTA — Privé Invitation */}
-      <section id="appointment" className="py-40 bg-paper text-center relative">
-        <div className="max-w-3xl mx-auto px-8">
-          <div className="inline-block p-4 mb-12 border border-gold/30 relative">
+      <section id="appointment" className="py-24 sm:py-40 bg-paper text-center relative">
+        <div className="max-w-3xl mx-auto px-5 sm:px-8">
+          <div className="inline-block p-3 sm:p-4 mb-8 sm:mb-12 border border-gold/30 relative">
             <span className="absolute -top-1 -left-1 w-2 h-2 bg-gold" />
             <span className="absolute -top-1 -right-1 w-2 h-2 bg-gold" />
             <span className="absolute -bottom-1 -left-1 w-2 h-2 bg-gold" />
             <span className="absolute -bottom-1 -right-1 w-2 h-2 bg-gold" />
             <p className="text-[10px] kerning-loose text-gold uppercase">Privé Access</p>
           </div>
-          <h2 className="font-serif text-5xl md:text-7xl mb-12 text-balance">
+          <h2 className="font-serif text-4xl sm:text-5xl md:text-7xl mb-8 sm:mb-12 text-balance leading-[1.05]">
             Your Bespoke <br />
             Legacy Begins.
           </h2>
-          <p className="text-charcoal/65 max-w-xl mx-auto mb-12 leading-relaxed">
+          <p className="text-charcoal/65 max-w-xl mx-auto mb-10 sm:mb-12 leading-relaxed text-sm sm:text-base">
             All appointments are conducted by invitation. Kindly indicate your preference and our
             concierge will respond within the day.
           </p>
-          <div className="flex flex-col md:flex-row gap-6 justify-center">
+          <div className="flex flex-col md:flex-row gap-4 sm:gap-6 justify-center">
             <a
               href="#"
-              className="bg-midnight text-paper px-12 py-5 text-[10px] kerning-loose uppercase hover:bg-gold hover:text-midnight transition-colors duration-500"
+              className="bg-midnight text-paper px-8 sm:px-12 py-4 sm:py-5 text-[10px] kerning-loose uppercase hover:bg-gold hover:text-midnight transition-colors duration-500"
             >
               Request Private Appointment
             </a>
             <a
               href="#"
-              className="border border-midnight/15 px-12 py-5 text-[10px] kerning-loose uppercase hover:bg-secondary transition-colors duration-500"
+              className="border border-midnight/15 px-8 sm:px-12 py-4 sm:py-5 text-[10px] kerning-loose uppercase hover:bg-secondary transition-colors duration-500"
             >
               Speak With A Style Advisor
             </a>
@@ -588,8 +621,8 @@ function Index() {
       </section>
 
       {/* Footer */}
-      <footer className="bg-secondary py-20 px-8 border-t border-stone-line">
-        <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-12">
+      <footer className="bg-secondary py-16 sm:py-20 px-5 sm:px-8 border-t border-stone-line">
+        <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-10 md:gap-12">
           <div>
             <p className="font-serif text-2xl">SPANNICK</p>
             <p className="text-[10px] kerning-loose text-charcoal/45 uppercase mt-2">
