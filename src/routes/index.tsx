@@ -229,6 +229,116 @@ function Index() {
         </div>
       </section>
 
+      {/* Distinguished Patrons — editorial portrait grid */}
+      <section className="bg-paper py-24 sm:py-32 px-5 sm:px-8 border-b border-stone-line">
+        <div className="max-w-7xl mx-auto">
+          <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 sm:mb-20 gap-6">
+            <div>
+              <p className="text-[10px] kerning-loose text-gold uppercase mb-4">
+                By Appointment to the Distinguished
+              </p>
+              <h2 className="font-serif text-3xl sm:text-5xl md:text-6xl leading-tight">
+                Dressing the <span className="italic">Republic's</span>
+                <br />
+                most discerning gentlemen.
+              </h2>
+            </div>
+            <p className="text-xs sm:text-sm text-charcoal/60 max-w-xs leading-relaxed">
+              Out of respect for our patrons, names are referenced only as a
+              matter of public record. Privacy is the foundation of our house.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-10">
+            {[
+              {
+                img: patronAnurag.url,
+                name: "Shri Anurag Thakur",
+                role: "Union Minister · Government of India",
+                note: "Fitted at the Jaipur atelier",
+              },
+              {
+                img: patronOmBirla1.url,
+                name: "Shri Om Birla",
+                role: "Hon'ble Speaker · Lok Sabha",
+                note: "Private consultation, New Delhi",
+              },
+              {
+                img: patronOmBirla2.url,
+                name: "A State Dignitary",
+                role: "In conversation with the House",
+                note: "Civil Lines residence",
+              },
+              {
+                img: patronAtelier.url,
+                name: "The Atelier",
+                role: "Final fitting · Bandhgala in Midnight Wool",
+                note: "Spannick House, Jaipur",
+              },
+            ].map((p, i) => (
+              <figure key={p.name} className={i % 2 === 1 ? "md:translate-y-12" : ""}>
+                <div className="relative w-full aspect-[4/5] overflow-hidden bg-midnight">
+                  <img
+                    src={p.img}
+                    alt={`${p.name} — ${p.role}`}
+                    loading="lazy"
+                    className="w-full h-full object-cover transition-transform duration-[1500ms] hover:scale-[1.03]"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-midnight/30 via-transparent to-transparent pointer-events-none" />
+                </div>
+                <figcaption className="mt-5 flex items-start justify-between gap-6 border-t border-stone-line pt-4">
+                  <div>
+                    <p className="font-serif text-lg sm:text-xl">{p.name}</p>
+                    <p className="text-[10px] sm:text-xs kerning-loose text-charcoal/60 uppercase mt-1">
+                      {p.role}
+                    </p>
+                  </div>
+                  <p className="text-[9px] sm:text-[10px] kerning-loose text-gold uppercase text-right whitespace-nowrap mt-1">
+                    {p.note}
+                  </p>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+
+          <div className="mt-16 sm:mt-24 pt-10 border-t border-stone-line flex flex-wrap justify-center gap-x-10 sm:gap-x-16 gap-y-4 text-center">
+            {[
+              ["1924", "Founded · Civil Lines, Jaipur"],
+              ["07", "Master Cutters in Residence"],
+              ["3,400+", "Bespoke Wardrobes Composed"],
+              ["27", "Cities Visited Annually"],
+            ].map(([num, label]) => (
+              <div key={label as string} className="min-w-[140px]">
+                <p className="font-serif text-2xl sm:text-4xl text-midnight">{num}</p>
+                <p className="text-[9px] sm:text-[10px] kerning-loose text-charcoal/55 uppercase mt-2">
+                  {label}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* As Featured In — press strip */}
+      <section className="bg-midnight py-16 px-5 sm:px-8 border-y border-paper/10">
+        <div className="max-w-7xl mx-auto text-center">
+          <p className="text-[10px] kerning-loose text-gold uppercase mb-8">
+            As Documented In
+          </p>
+          <div className="flex flex-wrap justify-center items-center gap-x-10 sm:gap-x-16 gap-y-6 font-serif text-paper/70 text-lg sm:text-2xl italic">
+            <span>Vogue India</span>
+            <span className="text-paper/20">·</span>
+            <span>GQ</span>
+            <span className="text-paper/20">·</span>
+            <span>The Voice of Fashion</span>
+            <span className="text-paper/20">·</span>
+            <span>Architectural Digest</span>
+            <span className="text-paper/20">·</span>
+            <span>Harper's Bazaar</span>
+          </div>
+        </div>
+      </section>
+
       {/* Editorial Gallery: Groom's Registry */}
       <section className="bg-midnight py-32 overflow-hidden">
         <div className="px-8 mb-20 flex flex-col md:flex-row justify-between items-start md:items-end gap-6 max-w-7xl mx-auto">
