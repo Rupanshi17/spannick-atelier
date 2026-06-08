@@ -239,7 +239,7 @@ function Index() {
 
       {/* Clientele prestige strip */}
       <section className="py-12 border-y border-stone-line bg-paper">
-        <div className="max-w-7xl mx-auto px-8 flex flex-wrap justify-center gap-x-12 gap-y-4">
+        <div className="max-w-7xl mx-auto px-5 sm:px-8 flex flex-wrap justify-center gap-x-8 sm:gap-x-12 gap-y-3 sm:gap-y-4">
           {[
             "Industrial Houses",
             "State Dignitaries",
