@@ -43,7 +43,7 @@ function Index() {
       {/* Navigation */}
       <nav className="fixed top-0 w-full z-40 flex justify-between items-center px-5 sm:px-8 py-4 sm:py-6 text-paper bg-midnight/30 backdrop-blur-md border-b border-paper/10">
         <div className="text-[9px] sm:text-[10px] kerning-loose font-medium uppercase">
-          Est. 1924
+          Est. 1994
         </div>
         <div className="absolute left-1/2 -translate-x-1/2">
           <span className="font-serif text-xl sm:text-2xl tracking-tight">SPANNICK</span>
@@ -88,11 +88,6 @@ function Index() {
           </div>
         </div>
 
-        {/* Pattern marker */}
-        <div className="absolute bottom-6 left-5 sm:bottom-12 sm:left-12 border-l border-gold/40 pl-3 sm:pl-4 py-1 sm:py-2 z-10">
-          <p className="text-[9px] sm:text-[10px] text-gold/70 uppercase kerning-loose mb-1">Pattern No.</p>
-          <p className="text-paper/80 font-serif text-xs sm:text-base">JL-001 / MMXXIV</p>
-        </div>
         <div className="absolute bottom-6 right-5 sm:bottom-12 sm:right-12 text-right z-10">
           <p className="text-[9px] sm:text-[10px] text-gold/70 uppercase kerning-loose mb-1">Chapter I</p>
           <p className="text-paper/80 font-serif italic text-xs sm:text-base">The Arrival</p>
@@ -122,7 +117,7 @@ function Index() {
               href="#journey"
               className="inline-block text-[10px] kerning-loose uppercase border-b border-gold pb-2 hover:text-gold transition-colors"
             >
-              Discover the Bespoke Journey
+              How a Spannick Suit is Made
             </a>
           </div>
 
@@ -151,9 +146,9 @@ function Index() {
           {[
             {
               num: "01. Private Suite",
-              title: "In-Residence Consultation",
+              title: "At Our Atelier, Always",
               body:
-                "Our Master Cutter travels globally to your residence, office, or chosen hotel suite for fitting and cloth selection.",
+                "Every Spannick gentleman is received personally at our Civil Lines flagship in Jaipur. Our Master Cutter does not travel — the craft, the cloth library, and the fittings remain here, where they have always been.",
             },
             {
               num: "02. Heritage Cloth",
@@ -177,24 +172,24 @@ function Index() {
         </div>
       </section>
 
-      {/* The Bespoke Journey */}
+      {/* How Your Suit Is Made */}
       <section id="journey" className="bg-paper py-32 px-8 border-t border-stone-line">
         <div className="max-w-7xl mx-auto">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-20 gap-6">
             <h2 className="font-serif text-4xl md:text-6xl">
-              The <span className="italic">Bespoke</span> Journey
+              How Your <span className="italic">Suit</span> Is Made
             </h2>
             <p className="text-[10px] kerning-loose text-gold uppercase max-w-xs">
-              Five chapters, refined across a century.
+              Five simple steps — from first visit to final delivery.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-5 border-t border-stone-line">
             {[
-              ["01", "Dialogue", "An unhurried conversation on lifestyle, posture, and intent."],
-              ["02", "Cloth", "Selection from our private archive of the world's finest mills."],
-              ["03", "The Cut", "Your pattern, hand-drawn on paper, exclusive to you alone."],
-              ["04", "Fitting", "Adjusted to the millimetre across two private appointments."],
-              ["05", "Delivery", "Hand-finished, pressed, registered in the house archive."],
+              ["01", "You Visit Us", "Step into our Jaipur atelier. We talk about the occasion, your style, and how you want to feel in the suit."],
+              ["02", "Choose Your Cloth", "Run your hand across our private fabric library — wools, silks, and rare weaves from the world's finest mills."],
+              ["03", "Measured & Cut", "We take 30+ measurements and draw a paper pattern made only for you. No two patterns are the same."],
+              ["04", "Two Fittings", "Come back twice as we shape the suit to your body — sleeves, shoulders, drape — adjusted to the millimetre."],
+              ["05", "You Take It Home", "Pressed, finished by hand, and recorded in our house archive. Aftercare is for life."],
             ].map(([n, t, b]) => (
               <div
                 key={n}
@@ -303,10 +298,10 @@ function Index() {
 
           <div className="mt-16 sm:mt-24 pt-10 border-t border-stone-line flex flex-wrap justify-center gap-x-10 sm:gap-x-16 gap-y-4 text-center">
             {[
-              ["1924", "Founded · Civil Lines, Jaipur"],
+              ["1994", "Founded · Civil Lines, Jaipur"],
               ["07", "Master Cutters in Residence"],
               ["3,400+", "Bespoke Wardrobes Composed"],
-              ["27", "Cities Visited Annually"],
+              ["30+", "Years of Craft"],
             ].map(([num, label]) => (
               <div key={label as string} className="min-w-[140px]">
                 <p className="font-serif text-2xl sm:text-4xl text-midnight">{num}</p>
@@ -362,7 +357,7 @@ function Index() {
             >
               <div className="w-full aspect-[2/3] overflow-hidden">
                 <img
-                  src={g.img}
+                  src={g.img.url}
                   alt={g.title}
                   loading="lazy"
                   width={800}
@@ -397,7 +392,7 @@ function Index() {
       <section className="grid grid-cols-1 md:grid-cols-2 border-t border-stone-line">
         <div className="relative flex flex-col justify-end p-12 min-h-[60vh] overflow-hidden">
           <img
-            src={groomIvory}
+            src={groomIvory.url}
             alt=""
             loading="lazy"
             className="absolute inset-0 w-full h-full object-cover -z-10 opacity-90"
@@ -463,15 +458,15 @@ function Index() {
               },
               {
                 q: "What is the investment for a Spannick commission?",
-                a: "A bespoke two-piece begins at ₹1,85,000. Sherwanis and ceremonial commissions are quoted on consultation, scaled to cloth selection, embellishment, and complexity.",
+                a: "A bespoke two-piece suit begins at ₹10,000. Sherwanis, three-piece commissions, and ceremonial wear are quoted on consultation, scaled to cloth selection, embellishment, and complexity.",
               },
               {
                 q: "How long is the typical commission?",
                 a: "Six to ten weeks from first measurement to delivery, including two fittings. Wedding wardrobes are accepted with a minimum of twelve weeks' notice.",
               },
               {
-                q: "Do you travel for fittings?",
-                a: "Yes. Our Master Cutter visits London, Dubai, Singapore, New York, and Mumbai on a private rotation. NRI patrons are notified of upcoming travel dates by the concierge.",
+                q: "Do I need to travel to Jaipur?",
+                a: "Yes — every commission is composed at our Civil Lines atelier in Jaipur. Our Master Cutter does not travel; the craft remains in one room, with one team, where it has always been. NRI patrons typically plan a single visit for measurement and a second for final fitting.",
               },
               {
                 q: "Is my appointment confidential?",
@@ -550,7 +545,7 @@ function Index() {
                 "The room remembers every gentleman it has dressed."
               </p>
               <p className="text-[9px] kerning-loose uppercase text-gold whitespace-nowrap">
-                Est. 1924
+                Est. 1994
               </p>
             </div>
           </div>
@@ -602,7 +597,7 @@ function Index() {
             </p>
             <p className="text-xs text-charcoal/55 mt-6 max-w-xs leading-relaxed">
               By appointment only. Specialists in bespoke tailoring for India's most
-              distinguished gentlemen since 1924.
+              distinguished gentlemen since 1994.
             </p>
           </div>
           <div className="flex flex-col sm:flex-row gap-10 sm:gap-16">
@@ -634,7 +629,7 @@ function Index() {
         </div>
         <div className="max-w-7xl mx-auto mt-16 pt-8 border-t border-stone-line flex flex-col md:flex-row justify-between gap-4">
           <p className="text-[10px] kerning-loose text-charcoal/35 uppercase">
-            © MMXXIV Spannick. All Rights Reserved.
+            © MMXXIV Spannick · Est. MCMXCIV. All Rights Reserved.
           </p>
           <p className="text-[10px] kerning-loose text-charcoal/35 uppercase">
             Privacy — Terms — Aftercare
