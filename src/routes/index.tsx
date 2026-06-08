@@ -586,33 +586,33 @@ function Index() {
       </section>
 
       {/* CTA — Privé Invitation */}
-      <section id="appointment" className="py-40 bg-paper text-center relative">
-        <div className="max-w-3xl mx-auto px-8">
-          <div className="inline-block p-4 mb-12 border border-gold/30 relative">
+      <section id="appointment" className="py-24 sm:py-40 bg-paper text-center relative">
+        <div className="max-w-3xl mx-auto px-5 sm:px-8">
+          <div className="inline-block p-3 sm:p-4 mb-8 sm:mb-12 border border-gold/30 relative">
             <span className="absolute -top-1 -left-1 w-2 h-2 bg-gold" />
             <span className="absolute -top-1 -right-1 w-2 h-2 bg-gold" />
             <span className="absolute -bottom-1 -left-1 w-2 h-2 bg-gold" />
             <span className="absolute -bottom-1 -right-1 w-2 h-2 bg-gold" />
             <p className="text-[10px] kerning-loose text-gold uppercase">Privé Access</p>
           </div>
-          <h2 className="font-serif text-5xl md:text-7xl mb-12 text-balance">
+          <h2 className="font-serif text-4xl sm:text-5xl md:text-7xl mb-8 sm:mb-12 text-balance leading-[1.05]">
             Your Bespoke <br />
             Legacy Begins.
           </h2>
-          <p className="text-charcoal/65 max-w-xl mx-auto mb-12 leading-relaxed">
+          <p className="text-charcoal/65 max-w-xl mx-auto mb-10 sm:mb-12 leading-relaxed text-sm sm:text-base">
             All appointments are conducted by invitation. Kindly indicate your preference and our
             concierge will respond within the day.
           </p>
-          <div className="flex flex-col md:flex-row gap-6 justify-center">
+          <div className="flex flex-col md:flex-row gap-4 sm:gap-6 justify-center">
             <a
               href="#"
-              className="bg-midnight text-paper px-12 py-5 text-[10px] kerning-loose uppercase hover:bg-gold hover:text-midnight transition-colors duration-500"
+              className="bg-midnight text-paper px-8 sm:px-12 py-4 sm:py-5 text-[10px] kerning-loose uppercase hover:bg-gold hover:text-midnight transition-colors duration-500"
             >
               Request Private Appointment
             </a>
             <a
               href="#"
-              className="border border-midnight/15 px-12 py-5 text-[10px] kerning-loose uppercase hover:bg-secondary transition-colors duration-500"
+              className="border border-midnight/15 px-8 sm:px-12 py-4 sm:py-5 text-[10px] kerning-loose uppercase hover:bg-secondary transition-colors duration-500"
             >
               Speak With A Style Advisor
             </a>
@@ -621,8 +621,8 @@ function Index() {
       </section>
 
       {/* Footer */}
-      <footer className="bg-secondary py-20 px-8 border-t border-stone-line">
-        <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-12">
+      <footer className="bg-secondary py-16 sm:py-20 px-5 sm:px-8 border-t border-stone-line">
+        <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-10 md:gap-12">
           <div>
             <p className="font-serif text-2xl">SPANNICK</p>
             <p className="text-[10px] kerning-loose text-charcoal/45 uppercase mt-2">
