@@ -368,9 +368,9 @@ function Index() {
       </section>
 
       {/* Editorial Gallery: Groom's Registry */}
-      <section className="bg-midnight py-32 overflow-hidden">
-        <div className="px-8 mb-20 flex flex-col md:flex-row justify-between items-start md:items-end gap-6 max-w-7xl mx-auto">
-          <h2 className="font-serif text-4xl md:text-6xl text-paper">
+      <section className="bg-midnight py-20 sm:py-32 overflow-hidden">
+        <div className="px-5 sm:px-8 mb-12 sm:mb-20 flex flex-col md:flex-row justify-between items-start md:items-end gap-4 sm:gap-6 max-w-7xl mx-auto">
+          <h2 className="font-serif text-3xl sm:text-4xl md:text-6xl text-paper">
             The <span className="italic">Groom's</span> Registry
           </h2>
           <p className="text-[10px] kerning-loose text-gold uppercase max-w-xs md:text-right">
@@ -378,7 +378,7 @@ function Index() {
           </p>
         </div>
 
-        <div className="flex gap-8 px-8 overflow-x-auto pb-12 snap-x scroll-px-8">
+        <div className="flex gap-5 sm:gap-8 px-5 sm:px-8 overflow-x-auto pb-12 snap-x scroll-px-5 sm:scroll-px-8">
           {[
             { img: groomIvory, label: "Ivory Silk Sherwani", title: "The Raj Palace Wedding", offset: false },
             { img: blackTie, label: "Black Tie Authority", title: "Evening of the Industrialists", offset: true },
@@ -386,7 +386,7 @@ function Index() {
           ].map((g) => (
             <figure
               key={g.title}
-              className={`min-w-[340px] md:min-w-[420px] snap-center ${g.offset ? "md:translate-y-12" : ""}`}
+              className={`min-w-[260px] sm:min-w-[340px] md:min-w-[420px] snap-center ${g.offset ? "md:translate-y-12" : ""}`}
             >
               <div className="w-full aspect-[2/3] overflow-hidden">
                 <img
@@ -400,7 +400,7 @@ function Index() {
               </div>
               <figcaption className="mt-4">
                 <p className="text-[10px] kerning-loose text-gold uppercase mb-1">{g.label}</p>
-                <p className="font-serif text-paper text-lg">{g.title}</p>
+                <p className="font-serif text-paper text-base sm:text-lg">{g.title}</p>
               </figcaption>
             </figure>
           ))}
@@ -408,10 +408,10 @@ function Index() {
       </section>
 
       {/* Testimonial — editorial pull-quote */}
-      <section className="py-32 px-8 bg-paper">
+      <section className="py-20 sm:py-32 px-5 sm:px-8 bg-paper">
         <div className="max-w-4xl mx-auto text-center">
-          <p className="text-gold font-serif text-5xl leading-none mb-8">&ldquo;</p>
-          <blockquote className="font-serif italic text-2xl md:text-4xl leading-snug text-charcoal text-balance mb-12">
+          <p className="text-gold font-serif text-5xl leading-none mb-6 sm:mb-8">&ldquo;</p>
+          <blockquote className="font-serif italic text-xl sm:text-2xl md:text-4xl leading-snug text-charcoal text-balance mb-10 sm:mb-12">
             Three generations of my family have been dressed at Spannick. They do not sell suits.
             They confer presence.
           </blockquote>
@@ -423,7 +423,7 @@ function Index() {
 
       {/* Wedding & NRI dual panel */}
       <section className="grid grid-cols-1 md:grid-cols-2 border-t border-stone-line">
-        <div className="relative flex flex-col justify-end p-12 min-h-[60vh] overflow-hidden">
+        <div className="relative flex flex-col justify-end p-6 sm:p-12 min-h-[55vh] sm:min-h-[60vh] overflow-hidden">
           <img
             src={groomIvory.url}
             alt=""
